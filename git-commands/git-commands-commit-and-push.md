@@ -1,4 +1,4 @@
-# Commit and release shared commands (`@commands-commit-and-push`)
+# Commit and release shared commands (`@git-commands-commit-and-push`)
 
 Use this command to commit, merge, tag, and push a release of the **shared commands submodule** (`.cursor/commands/shared`) — the `cursor_commands` repository.
 
