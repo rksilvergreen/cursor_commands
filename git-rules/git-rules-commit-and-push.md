@@ -1,8 +1,8 @@
-# Commit and release shared rules (`@rules-commit-and-push`)
+# Commit and release shared rules (`@git-rules-commit-and-push`)
 
 Use this command to commit, merge, tag, and push a release of the **shared rules submodule** (`.cursor/rules/shared`) — the `cursor_rules` repository.
 
-This is **not** the same as `@git-commit-and-push`, `@commands-commit-and-push`, or `@git-merge-to-main`, which operate on the main project or the commands submodule. This command targets the rules submodule's own repository only.
+This is **not** the same as `@git-commit-and-push`, `@git-commands-commit-and-push`, or `@git-merge-to-main`, which operate on the main project or the commands submodule. This command targets the rules submodule's own repository only.
 
 ## Workflow overview
 
