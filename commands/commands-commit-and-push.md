@@ -29,6 +29,13 @@ submodule_path = str(Path(workspace_root) / ".cursor" / "commands" / "shared")
 Before doing anything else, check the current branch inside the submodule. If it is not `develop`, switch to it:
 
 ```python
+import sys
+from pathlib import Path
+
+_git_helpers = Path(workspace_root) / ".cursor" / "commands" / "shared" / "git"
+if str(_git_helpers) not in sys.path:
+    sys.path.insert(0, str(_git_helpers))
+
 import git_commands as gc
 
 gc.git_switch("develop", cwd=submodule_path)
@@ -38,7 +45,7 @@ If the switch fails (e.g. the branch does not exist), stop and tell the user.
 
 ## Step 2 — Commit and push on `develop`
 
-Use **`git_commit_and_push`** in **`commands/git/git_custom_commands.py`**.
+Use **`git_commit_and_push`** in **`commands/shared/git/git_custom_commands.py`**.
 
 **Always pass `path`** pointing to the submodule. The two arguments you must always supply are **`path`** and **`message`** (composed below). Unless the user explicitly specifies other arguments, leave them out and let **`git_commit_and_push`** use the defaults.
 
@@ -75,7 +82,7 @@ Do not add a trailing tool or editor signature to the message.
 
 If the user provided a version when invoking the command, use it and skip this step.
 
-Otherwise, look up the **latest version tag** in the submodule using functions from **`commands/git/git_commands.py`**.
+Otherwise, look up the **latest version tag** in the submodule using functions from **`commands/shared/git/git_commands.py`**.
 
 **Primary** — use `git_describe`:
 
@@ -105,7 +112,7 @@ Do **not** invent a version yourself.
 
 ## Step 4 — Merge to `main` and tag
 
-Use **`git_merge_to_main`** in **`commands/git/git_custom_commands.py`**.
+Use **`git_merge_to_main`** in **`commands/shared/git/git_custom_commands.py`**.
 
 **Always pass `path`** pointing to the submodule, and pass the **`version`** from Step 3. Leave all other arguments at their defaults unless the user specifies otherwise.
 
