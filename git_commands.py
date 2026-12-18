@@ -603,6 +603,7 @@ def git_tag(
     name: Optional[str] = None,
     *,
     list_tags: bool = False,
+    sort: Optional[str] = None,
     annotate: bool = False,
     message: Optional[str] = None,
     sign: bool = False,
@@ -616,6 +617,8 @@ def git_tag(
     args: List[str] = ["tag"]
     if list_tags:
         args.append("--list")
+    if sort:
+        args.extend(["--sort", sort])
     if delete:
         args.extend(["-d", delete])
         return run_git(*args, cwd=cwd, check=check, capture_output=capture_output)
