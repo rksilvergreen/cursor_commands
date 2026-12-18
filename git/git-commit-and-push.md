@@ -4,13 +4,13 @@ Use this command to stage, commit, and push changes to the remote repository wit
 
 ## How to call `git_commit_and_push`
 
-Use the function **`git_commit_and_push`** in **`commands/git/git_custom_commands.py`**.
+Use the function **`git_commit_and_push`** in **`commands/shared/git/git_custom_commands.py`**.
 
 It is not this command's job to edit files. If you spot an error, you may mention it, but continue running **`git_commit_and_push`** without editing any files.
 
 ## Arguments
 
-All parameters are defined on **`git_commit_and_push`** in **`commands/git/git_custom_commands.py`**: **`path`**, **`message`**, **`stage_all`**, **`push`**, **`remote_name`**, **`set_upstream_if_missing`**, and **`strict_push`**.
+All parameters are defined on **`git_commit_and_push`** in **`commands/shared/git/git_custom_commands.py`**: **`path`**, **`message`**, **`stage_all`**, **`push`**, **`remote_name`**, **`set_upstream_if_missing`**, and **`strict_push`**.
 
 Unless the user explicitly specifies an argument, leave it out and let **`git_commit_and_push`** use the default defined in the function. The one required argument is **`message`**, which you must compose before calling the function.
 

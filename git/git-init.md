@@ -4,13 +4,13 @@ Use this command to initialize a local Git repo with a **main** / **develop** la
 
 ## How to call `git_init`
 
-Use the function **`git_init`** in **`commands/git/git_custom_commands.py`**.
+Use the function **`git_init`** in **`commands/shared/git/git_custom_commands.py`**.
 
 It is not this command's job to edit files. If you spot an error, you may mention it, but continue running **`git_init`** without editing any files.
 
 ## Arguments
 
-All parameters are defined on **`git_init`** in **`commands/git/git_custom_commands.py`**: **`path`**, **`repository_name`**, **`main_branch`**, **`develop_branch`**, **`initial_commit_message`**, **`remote_name`**, **`create_github_repository`**, **`github_public`**, **`github_license`**, **`github_description`**, **`github_cli_executable`**, **`continue_without_github_if_cli_unavailable`**, **`strict_github`**, **`existing_repository`**, and **`reinitialize_backup_git_dir`**.
+All parameters are defined on **`git_init`** in **`commands/shared/git/git_custom_commands.py`**: **`path`**, **`repository_name`**, **`main_branch`**, **`develop_branch`**, **`initial_commit_message`**, **`remote_name`**, **`create_github_repository`**, **`github_public`**, **`github_license`**, **`github_description`**, **`github_cli_executable`**, **`continue_without_github_if_cli_unavailable`**, **`strict_github`**, **`existing_repository`**, and **`reinitialize_backup_git_dir`**.
 
 Unless the user explicitly specifies an argument, leave it out and let **`git_init`** use the default defined in the function.
 

@@ -14,13 +14,13 @@ Then ask whether they are sure they want to proceed. Only run **`git_reinit`** a
 
 ## How to call `git_reinit`
 
-Use the function **`git_reinit`** in **`commands/git/git_custom_commands.py`**.
+Use the function **`git_reinit`** in **`commands/shared/git/git_custom_commands.py`**.
 
 It is not this command's job to edit files. If you spot an error, you may mention it, but continue running **`git_reinit`** without editing any files.
 
 ## Arguments
 
-All parameters are defined on **`git_reinit`** in **`commands/git/git_custom_commands.py`**: **`path`**, **`main_branch`**, **`develop_branch`**, **`initial_commit_message`**, **`remote_name`**, **`push`**, **`prune_remote`**, **`use_force_with_lease`**, and **`strict_push`**.
+All parameters are defined on **`git_reinit`** in **`commands/shared/git/git_custom_commands.py`**: **`path`**, **`main_branch`**, **`develop_branch`**, **`initial_commit_message`**, **`remote_name`**, **`push`**, **`prune_remote`**, **`use_force_with_lease`**, and **`strict_push`**.
 
 Unless the user explicitly specifies an argument, leave it out and let **`git_reinit`** use the default defined in the function.
 
