@@ -29,4 +29,9 @@ Organize these into a document that reads naturally. Use headings that fit the c
 
 ## Output format
 
-Present the full Markdown content directly in the conversation, inside a single fenced code block (` ```md ... ``` `), so the user can copy it into a `.md` file. Do **not** create or edit any files yourself.
+Write the summary as a **Markdown file** (`.md`). Create the file in the workspace; do not only paste the content in chat.
+
+- **Path** — If the user gives a file path (or folder + name), use it. If they do not, place the file at the **root of the project** (e.g. `summary-topic.md`).
+- **Title and filename** — If the user gives a document title and/or filename, use those (derive a sensible filename from the title when only a title is given). If they do not, choose a **short, descriptive title** and a matching **kebab-case** `.md` filename that reflects the conversation’s conclusions.
+
+The file should start with an H1 matching the chosen title, then the structured body from the guidelines above. After writing the file, tell the user the path and give a brief overview of what the document contains.
